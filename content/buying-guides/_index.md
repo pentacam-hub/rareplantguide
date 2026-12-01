@@ -9,6 +9,7 @@ Practical product comparisons for rare plant growers. Each guide keeps the choic
 
 ## Start with these buying guides
 
+- **[Christmas Gifts for Plant Lovers: 3 Useful Picks for 2026](/buying-guides/christmas-gifts-for-plant-lovers/)** — a seasonal shortlist with a clip-on grow light, precision pruning snips and sphagnum moss.
 - **[Best Grow Lights for Rare Plants in 2026](/buying-guides/best-selling-grow-lights/)** — three lighting formats for existing lamps, compact one-plant setups and smaller collections.
 - **[Best Humidifiers for Rare Plants in 2026](/buying-guides/best-humidifiers-for-rare-plants/)** — compare a large smart humidifier, a compact smart model and a simple tabletop option by room size and humidity control.
 - **[Essential Propagation Supplies for Variegated Monstera](/buying-guides/best-propagation-supplies-variegated-monstera/)** — a stripped-down propagation kit built around a clean cut, airy rooting medium and an optional rooting aid.
