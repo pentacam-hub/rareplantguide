@@ -58,8 +58,8 @@ TAG = '''<!-- Google tag (gtag.js) -->
 
       if (
         url.origin === window.location.origin &&
-        /^\\/buying-guides(?:\\/|$)/.test(url.pathname) &&
-        !/^\\/buying-guides(?:\\/|$)/.test(window.location.pathname)
+        /^\/buying-guides(?:\/|$)/.test(url.pathname) &&
+        !/^\/buying-guides(?:\/|$)/.test(window.location.pathname)
       ) {
         gtag('event', 'buying_guide_click', eventParams(link, url));
       }
