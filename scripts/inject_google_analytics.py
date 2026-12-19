@@ -41,10 +41,10 @@ TAG = '''<!-- Google tag (gtag.js) -->
       };
     }
 
-    function isAmazonHost(hostname) {
-      return hostname === 'amzn.to' || hostname === 'amazon.com' || /(^|\.)amazon\.[a-z.]+$/i.test(hostname);
-    }
-
+    // affiliate_click is intentionally NOT emitted here.
+    // layouts/partials/extend_head.html owns affiliate-network tracking and
+    // emits exactly one affiliate_click per user click. Keeping ownership in
+    // one place prevents Amazon clicks from being counted twice.
     document.addEventListener('click', function (event) {
       var link = event.target.closest && event.target.closest('a[href]');
       if (!link) return;
@@ -56,14 +56,10 @@ TAG = '''<!-- Google tag (gtag.js) -->
         return;
       }
 
-      if (isAmazonHost(url.hostname)) {
-        gtag('event', 'affiliate_click', eventParams(link, url));
-      }
-
       if (
         url.origin === window.location.origin &&
-        /^\/buying-guides(?:\/|$)/.test(url.pathname) &&
-        !/^\/buying-guides(?:\/|$)/.test(window.location.pathname)
+        /^\\/buying-guides(?:\\/|$)/.test(url.pathname) &&
+        !/^\\/buying-guides(?:\\/|$)/.test(window.location.pathname)
       ) {
         gtag('event', 'buying_guide_click', eventParams(link, url));
       }
